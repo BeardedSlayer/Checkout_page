@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление заказа</title>
+    <link href="/style.css" rel="stylesheet">
+</head>
+<body class="bg-white text-text-dark antialiased">
+
+<!-- 1. Хедер -->
+<header class="bg-white w-full">
+    <div class="max-w-[1200px] mx-auto p-6 flex flex-col gap-4 items-start md:flex-row md:justify-between md:items-center">
+
+        <!-- Лого -->
+        <div class="text-3xl font-extrabold uppercase tracking-wider text-main-blue">
+            Furniture
+        </div>
+
+        <!-- Степпер -->
+        <div class="flex items-center gap-2 text-sm font-medium text-gray-500">
+            <div class="group flex items-center gap-2 cursor-pointer">
+                <div class="w-6 h-6 rounded-full border border-main-blue flex items-center justify-center bg-blue-50 text-main-blue transition-all group-hover:bg-main-blue group-hover:text-white">
+                    <span class="block group-hover:hidden text-xs">✓</span>
+                    <span class="hidden group-hover:block text-xs font-bold">1</span>
+                </div>
+                <span class="group-hover:text-text-dark">Cart</span>
+            </div>
+            <div class="w-8 h-[1px] bg-gray-300"></div>
+            <div class="group flex items-center gap-2 cursor-pointer">
+                <div class="w-6 h-6 rounded-full border border-main-blue flex items-center justify-center bg-blue-50 text-main-blue transition-all group-hover:bg-main-blue group-hover:text-white">
+                    <span class="block group-hover:hidden text-xs">✓</span>
+                    <span class="hidden group-hover:block text-xs font-bold">2</span>
+                </div>
+                <span class="group-hover:text-text-dark">Review</span>
+            </div>
+            <div class="w-8 h-[1px] bg-gray-300"></div>
+            <div class="flex items-center gap-2">
+                <div class="w-6 h-6 rounded-full bg-main-blue text-white flex items-center justify-center text-xs font-bold">3</div>
+                <span class="text-text-dark font-semibold">Checkout</span>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<!-- 2. Гл.блок  -->
+<main class="bg-brand-gray w-full py-12">
+    <div class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+        <!-- Форма -->
+        <div class="lg:col-span-2 space-y-6">
+            <h1 class="text-3xl font-bold text-text-dark">Checkout</h1>
+            <h2 class="text-xl font-bold text-text-dark pt-2">Shipping Information</h2>
+
+            <div class="space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-text-dark after:content-['*'] after:text-red-500 after:ml-0.5">Full name</label>
+                    <input type="text" placeholder="Enter full name" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-text-dark after:content-['*'] after:text-red-500 after:ml-0.5">Email address</label>
+                    <input type="email" placeholder="Enter email address" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-text-dark after:content-['*'] after:text-red-500 after:ml-0.5">Phone number</label>
+                    <input type="tel" placeholder="Enter phone number" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-text-dark after:content-['*'] after:text-red-500 after:ml-0.5">Country</label>
+                    <input type="text" placeholder="Enter your country" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-text-dark">City</label>
+                        <input type="text" placeholder="Enter city" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-text-dark">State</label>
+                        <input type="text" placeholder="Enter state" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-text-dark">ZIP Code</label>
+                        <input type="text" placeholder="Enter ZIP code" class="w-full bg-brand-gray mt-1.5 p-3 border border-input-border rounded-lg placeholder-text-plc focus:outline-none focus:border-main-blue transition-all text-sm">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Корзина  -->
+        <div class="lg:col-span-1 space-y-6 lg:pt-14">
+            <h2 class="text-xl font-bold text-text-dark">Review your cart</h2>
+
+            <!-- Товары -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-4">
+                    <div class="w-20 h-20 bg-white border border-img-border rounded-xl flex items-center justify-center overflow-hidden shrink-0">
+                        <div class="text-xs text-gray-400">
+                            <img src="sofa.png" alt="Диван">
+                        </div>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="text-sm font-semibold text-text-dark truncate">DuoComfort Sofa Premium</h3>
+                        <p class="text-xs text-special-text mt-0.5">1x</p>
+                        <p class="text-sm font-bold text-text-dark mt-1">$20.00</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-20 h-20 bg-white border border-img-border rounded-xl flex items-center justify-center overflow-hidden shrink-0">
+                        <div class="text-xs text-gray-400">
+                            <img src="table.png" alt="Стол">
+                        </div>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <h3 class="text-sm font-semibold text-text-dark truncate">IronOne Desk</h3>
+                        <p class="text-xs text-special-text mt-0.5">1x</p>
+                        <p class="text-sm font-bold text-text-dark mt-1">$25.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Цены -->
+            <div class="pt-4 space-y-3 text-sm text-span-gray">
+                <div class="flex justify-between"><span>Subtotal</span><span class="font-semibold text-text-dark">$45.00</span></div>
+                <div class="flex justify-between"><span>Shipping</span><span class="font-semibold text-text-dark">$5.00</span></div>
+                <div class="flex justify-between"><span>Discount</span><span class="font-semibold text-text-dark">-$10.00</span></div>
+                <div class="flex justify-between text-base font-bold text-text-dark pt-3">
+                    <span>Total</span><span>$40.00</span>
+                </div>
+            </div>
+
+            <button class="w-full py-3.5 bg-main-blue text-white font-semibold rounded-xl hover:bg-main-blue-hover transition-colors duration-200 shadow-sm">
+                Pay Now
+            </button>
+        </div>
+
+    </div>
+</main>
+
+<!-- Футер -->
+<footer class="bg-white w-full py-8 text-center text-xs text-special-text">
+    © 2025 Furniture, Inc. All Rights Reserved
+</footer>
+
+</body>
+</html>
